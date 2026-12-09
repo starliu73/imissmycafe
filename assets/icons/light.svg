@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .light-cls-1 {
+        stroke-width: 0px;
+      }
+
+      .fill-style {
+        fill: #000;
+      }
+
+      .light-cls-2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 16px;
+      }
+
+      .stroke-style {
+        stroke: #000;
+      }
+    </style>
+  </defs>
+  <g id="lightmode">
+    <path class="light-cls-1 fill-style" d="M100,82.5c9.65,0,17.5,7.85,17.5,17.5s-7.85,17.5-17.5,17.5-17.5-7.85-17.5-17.5,7.85-17.5,17.5-17.5M100,67.5c-17.95,0-32.5,14.55-32.5,32.5s14.55,32.5,32.5,32.5,32.5-14.55,32.5-32.5-14.55-32.5-32.5-32.5h0Z"/>
+    <g>
+      <g id="_Radial_Repeat_" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="100" y1="158" x2="100" y2="144"/>
+      </g>
+      <g id="_Radial_Repeat_-2" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="58.99" y1="141.01" x2="68.89" y2="131.11"/>
+      </g>
+      <g id="_Radial_Repeat_-3" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="42" y1="100" x2="56" y2="100"/>
+      </g>
+      <g id="_Radial_Repeat_-4" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="58.99" y1="58.99" x2="68.89" y2="68.89"/>
+      </g>
+      <g id="_Radial_Repeat_-5" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="100" y1="42" x2="100" y2="56"/>
+      </g>
+      <g id="_Radial_Repeat_-6" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="141.01" y1="58.99" x2="131.11" y2="68.89"/>
+      </g>
+      <g id="_Radial_Repeat_-7" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="158" y1="100" x2="144" y2="100"/>
+      </g>
+      <g id="_Radial_Repeat_-8" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <line class="light-cls-2 stroke-style" x1="141.01" y1="141.01" x2="131.11" y2="131.11"/>
+      </g>
+    </g>
+  </g>
+</svg>

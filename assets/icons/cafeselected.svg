@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="50px"
+	 height="50px" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+<style type="text/css">
+	.st1cs{fill:#FFFFFF;}
+	.st2cs{fill:none;stroke:#FFFFFF;stroke-width:5;stroke-miterlimit:10;}
+	</style>
+<g id="CafeSelected">
+	<path class="st1cs" d="M3.36,19.32l35.35-0.04c0,0-2.64,20.22-17.21,20.22C7.05,39.5,3.36,19.32,3.36,19.32z"/>
+	<path class="st2cs" d="M38.76,16.06c0,8.01-0.5,23.56-17.75,23.43C4.85,39.5,3.26,24.07,3.26,16.06"/>
+	<ellipse class="st2cs" cx="21.01" cy="16.06" rx="17.75" ry="5.56"/>
+	<path class="st2cs" d="M39.52,19.96c10.81-2.71,9.33,16.79-3.48,11.48"/>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <style>
+      .cls-1off {
+        fill: none;
+        stroke: #010101;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 15px;
+      }
+      .stroke-style {
+        stroke: #000;
+      }
+    </style>
+  </defs>
+  <g id="winter_off">
+    <path class="cls-1off stroke-style" d="M105.09,76.39c16.52,6.13,28.3,22.04,28.3,40.69,0,23.96-19.43,43.39-43.39,43.39s-43.39-19.43-43.39-43.39c0-17.97,10.93-33.39,26.5-39.98"/>
+    <circle class="cls-1off stroke-style" cx="90" cy="49.01" r="29.67"/>
+    <line class="cls-1off stroke-style" x1="20.62" y1="88.21" x2="48.09" y2="101.31"/>
+    <line class="cls-1off stroke-style" x1="34.35" y1="79.78" x2="34.35" y2="94.76"/>
+    <line class="cls-1off stroke-style" x1="159.38" y1="87.93" x2="131.91" y2="101.04"/>
+    <line class="cls-1off stroke-style" x1="145.65" y1="79.5" x2="145.65" y2="94.48"/>
+  </g>
+</svg>

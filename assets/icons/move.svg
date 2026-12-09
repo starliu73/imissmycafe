@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 15px;
+      }
+      .stroke-style {
+        stroke: #000;
+      }
+    </style>
+  </defs>
+  <g>
+    <polyline class="cls-1 stroke-style" points="159.28 71.5 133.28 33.5 107.28 71.5"/>
+    <line class="cls-1 stroke-style" x1="133.28" y1="33.5" x2="133.28" y2="166.5"/>
+  </g>
+  <g>
+    <polyline class="cls-1 stroke-style" points="41.28 128.5 67.28 166.5 93.28 128.5"/>
+    <line class="cls-1 stroke-style" x1="67.28" y1="166.5" x2="67.28" y2="33.5"/>
+  </g>
+</svg>

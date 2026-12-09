@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "new-spirit";
+  src: url("assets/fonts/new-spirit-regular.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "new-spirit";
+  src: url("assets/fonts/new-spirit-bold.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
+.tk-new-spirit { font-family: "new-spirit", serif; }

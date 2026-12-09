@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .dark-cls-1  {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 15px;
+      }
+      .stroke-style {
+        stroke: #000;
+      }
+    </style>
+  </defs>
+  <g id="darkmode">
+    <path class="dark-cls-1  stroke-style" d="M123.84,120.11c-24.96,0-45.2-20.24-45.2-45.2,0-11.05,3.97-21.16,10.55-29.01-22.76,5.93-39.56,26.63-39.56,51.25,0,29.25,23.71,52.96,52.96,52.96,25.45,0,46.69-17.95,51.79-41.88-8.04,7.38-18.76,11.88-30.54,11.88Z"/>
+  </g>
+</svg>

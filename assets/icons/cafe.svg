@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="50px"
+	 height="50px" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+<style type="text/css">
+	.st0c{fill:none;stroke:#ABABAB;stroke-width:5;stroke-miterlimit:10;}
+</style>
+<g id="Cafe">
+	<path class="st0c" d="M38.76,16.06c0,8.01-0.5,23.56-17.75,23.43C4.85,39.5,3.26,24.07,3.26,16.06"/>
+	<ellipse class="st0c" cx="21.01" cy="16.06" rx="17.75" ry="5.56"/>
+	<path class="st0c" d="M39.52,19.96c10.81-2.71,9.33,16.79-3.48,11.48"/>
+</g>
+</svg>

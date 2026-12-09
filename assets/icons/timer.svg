@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .fill-style {
+        fill: #000;
+      }
+
+      .timer-cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .timer-cls-2, .timer-cls-3 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-width: 15px;
+      }
+
+      .stroke-style {
+        stroke: #000;
+      }
+
+      .timer-cls-3 {
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="timer">
+    <path class="timer-cls-2 stroke-style" d="M106.77,40.39c-2.22-.25-4.48-.39-6.77-.39-33.14,0-60,26.86-60,60s26.86,60,60,60,60-26.86,60-60"/>
+    <g>
+      <g id="_Radial_Repeat_" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <circle class="fill-style" cx="126.27" cy="46.7" r="7.5"/>
+      </g>
+      <g id="_Radial_Repeat_-2" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <circle class="fill-style" cx="144.67" cy="60.81" r="7.5"/>
+      </g>
+      <g id="_Radial_Repeat_-3" data-name="&amp;lt;Radial Repeat&amp;gt;">
+        <circle class="fill-style" cx="156.26" cy="80.89" r="7.5"/>
+      </g>
+    </g>
+    <polyline class="timer-cls-3 stroke-style" points="97 70.15 97 107 117.28 121.65"/>
+  </g>
+</svg>

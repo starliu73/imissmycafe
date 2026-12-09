@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .trash-cls-1 {
+        stroke-miterlimit: 10;
+        fill: none;
+        stroke-linecap: round;
+        stroke-width: 15px;
+        stroke-linejoin: round;
+        stroke: #000;
+      }
+      .stroke-style {
+        stroke: #000;
+      }
+    </style>
+  </defs>
+  <line class="trash-cls-1 stroke-style" x1="153.78" y1="52.15" x2="45.63" y2="52.15"/>
+  <path class="trash-cls-1 stroke-style" d="M51.28,71.65v80c.24,10.68,5.69,16.23,16,17h68c9.24.24,12.78-6.38,13-17v-80"/>
+  <line class="trash-cls-1 stroke-style" x1="115.28" y1="87.28" x2="115.28" y2="134.49"/>
+  <line class="trash-cls-1 stroke-style" x1="85.85" y1="87.28" x2="85.85" y2="134.49"/>
+  <polyline class="trash-cls-1 stroke-style" points="80.59 52.15 80.59 31.93 120 31.93 120 52.15"/>
+</svg>

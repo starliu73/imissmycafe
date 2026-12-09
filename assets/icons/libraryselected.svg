@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="50px"
+	 height="50px" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+<style type="text/css">
+	.st5ls{fill:#FFFFFF;stroke:#FFFFFF;stroke-width:5;stroke-linecap:round;stroke-miterlimit:10;}
+	.st6ls{fill:#FFFFFF;stroke:#FFFFFF;stroke-width:5;stroke-linejoin:round;stroke-miterlimit:10;}
+</style>
+<g id="LibrarySelected">
+	<line class="st5ls" x1="10.91" y1="8.92" x2="10.91" y2="41.08"/>
+	<line class="st5ls" x1="20.23" y1="8.92" x2="20.23" y2="41.08"/>
+	<polygon class="st6ls" points="29.55,8.92 29.55,41.08 39.09,41.08 38.87,16.35 	"/>
+</g>
+</svg>

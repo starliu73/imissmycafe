@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .todo-cls-1 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 12px;
+      }
+
+      .todo-cls-1, .todo-cls-2 {
+        fill: none;
+      }
+
+      .stroke-style {
+        stroke: #000;
+      }
+
+      .todo-cls-2 {
+        stroke-miterlimit: 10;
+        stroke-width: 15px;
+      }
+    </style>
+  </defs>
+  <g id="todo">
+    <rect class="todo-cls-2 stroke-style" x="46.88" y="49.75" width="106.24" height="100.5" rx="12.72" ry="12.72"/>
+    <polyline class="todo-cls-1 stroke-style" points="68.28 83.65 74.28 89.65 86.28 77.65"/>
+    <line class="todo-cls-1 stroke-style" x1="105.28" y1="84.81" x2="131.78" y2="84.81"/>
+    <polyline class="todo-cls-1 stroke-style" points="68.81 119.04 74.81 125.04 86.81 113.04"/>
+    <line class="todo-cls-1 stroke-style" x1="105.81" y1="120.2" x2="132.31" y2="120.2"/>
+  </g>
+</svg>
